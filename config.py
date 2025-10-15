@@ -1,0 +1,3 @@
+TOKEN = '8040333848:AAGemM12WIaqYz5vRt2N-rwflLIHaW8QlFM'
+
+Poly_Key = "YmM9E5PgwGwh9aquriUT_kbUl4z5j94R"
